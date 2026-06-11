@@ -1,0 +1,9 @@
+# Exported data — never commit
+claude-export/
+*.zip
+
+# Build artifacts
+claude-extractor
+
+# OS noise
+.DS_Store
